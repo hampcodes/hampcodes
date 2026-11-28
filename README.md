@@ -11,4 +11,4 @@ Es un espacio para aprender programación y uso de inteligencia artificial media
 ## Canal de YouTube
 
 > **Nunca pares de aprender. Sé parte del cambio.**  
-> Suscríbete en &lt;a href=&quot;https://www.youtube.com/@hampcode&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;youtube.com/@hampcode&lt;/a&gt;
+> Suscríbete en [youtube.com/@hampcode](https://www.youtube.com/@hampcode)
